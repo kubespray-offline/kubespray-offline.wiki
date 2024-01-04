@@ -14,4 +14,6 @@ Kubespray に合わせるもの
 
 * imagelists/images.txt
   - 変更する場合は target-scripts の　start-*.sh も変更必要
+* pkglist/*
+
 
