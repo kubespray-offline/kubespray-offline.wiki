@@ -6,8 +6,6 @@ Kubespray に合わせるもの
   - KUBESPRAY_VERSION
   - runc, containerd, nerdctl, cni の各バージョンを修正 (Kubespray に合わせる)
     - [roles/kubespray-defaults/defaults/main/download.yml](https://github.com/kubernetes-sigs/kubespray/blob/master/roles/kubespray-defaults/defaults/main/download.yml) を参照
-* install-nerdctl.sh
-  - nerdctl のバージョンを修正
 * requirements.txt
   - kubespray に合わせる
 * ChangeLog.md
