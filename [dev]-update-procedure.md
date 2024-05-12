@@ -6,6 +6,7 @@ Kubespray に合わせるもの
   - config.sh, target-scripts/config.sh の２つ
 * target-scripts/install-containerd.sh
   - runc, containerd, nerdctl, cni の各バージョンを修正 (Kubespray に合わせる)
+  - [roles/kubespray-defaults/defaults/main/download.yml](https://github.com/kubernetes-sigs/kubespray/blob/master/roles/kubespray-defaults/defaults/main/download.yml) を参照
 * install-nerdctl.sh
   - nerdctl のバージョンを修正
 * requirements.txt
