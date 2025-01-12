@@ -19,8 +19,8 @@ Python 3 はいくつかバージョンがある
   - python3.12
 * 9.x
   - python3 => 3.9
-  - python3.11
-  - python3.12 => これを使う
+  - python3.11 => これを使う
+  - python3.12
 
 ## Ubuntu
 
