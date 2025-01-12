@@ -16,5 +16,14 @@ Python 3 はいくつかバージョンがある
   - python3.11
   - python3.12 => これを使う
 
+## Ubuntu
+
+* 20.04
+  - python3 => 3.8
+  - python3.9
+  - ppa:deadsnakes/ppa を使用する場合
+    - python3.11 => これを使う
+
+
 
 
