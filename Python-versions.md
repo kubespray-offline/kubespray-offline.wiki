@@ -4,7 +4,7 @@
 
 * 8.x
   - python3 => 3.6
-  - python3.11 => Use this
+  - python3.11 => これを使う
 * 9.x
 
 
