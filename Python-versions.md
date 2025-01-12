@@ -24,6 +24,11 @@ Python 3 はいくつかバージョンがある
   - ppa:deadsnakes/ppa を使用すれば python3.10 以降も使える
     - python3.11 => これを使う
 * 22.04
+  - python3 => 3.10
+  - python3.11 => これを使う
+* 24.04
+  - python3 => 3.12
+  - python3.12 => これを使う
 
 
 
