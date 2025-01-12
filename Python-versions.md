@@ -21,8 +21,10 @@ Python 3 はいくつかバージョンがある
 * 20.04
   - python3 => 3.8
   - python3.9
-  - ppa:deadsnakes/ppa を使用する場合
+  - ppa:deadsnakes/ppa を使用すれば python3.10 以降も使える
     - python3.11 => これを使う
+* 22.04
+
 
 
 
