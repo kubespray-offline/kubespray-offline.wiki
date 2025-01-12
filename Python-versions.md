@@ -1,5 +1,9 @@
 # Python versions
 
+Kubespray 2.27.0 -> ansible 9.13.0 -> ansible-core 2.16.14
+
+[Ansible support matrix](https://docs.ansible.com/ansible/latest/reference_appendices/release_and_maintenance.html#ansible-core-support-matrix)
+
 ## RHEL / AlmaLinux / RockyLinux
 
 Python 3 はいくつかバージョンがある
