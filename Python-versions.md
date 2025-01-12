@@ -2,9 +2,19 @@
 
 ## RHEL / AlmaLinux / RockyLinux
 
+Python 3 はいくつかバージョンがある
+
 * 8.x
   - python3 => 3.6
+  - python36
+  - python38
+  - python39
   - python3.11 => これを使う
+  - python3.12
 * 9.x
+  - python3 => 3.9
+  - python3.11
+  - python3.12 => これを使う
+
 
 
