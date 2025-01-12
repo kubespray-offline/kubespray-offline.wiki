@@ -2,9 +2,9 @@
 
 [Ansible support matrix](https://docs.ansible.com/ansible/latest/reference_appendices/release_and_maintenance.html#ansible-core-support-matrix)
 
-Kubespray 2.27.0 -> ansible 9.13.0 -> ansible-core 2.16.14
+Kubespray 2.27.0 -> ansible 9.13.0 -> ansible-core 2.16.14 -> Python 3.10 - 3.12
 
-=> Python 3.10 - 3.12
+現時点では、Ubuntu 24.04 のみ Python 3.12 を使い、その他はすべて Python 3.11 を使う
 
 ## RHEL / AlmaLinux / RockyLinux
 
