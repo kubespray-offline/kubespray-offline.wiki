@@ -52,8 +52,10 @@ Python 3 はいくつかバージョンがある
 
 * prepare-pkgs.sh
   - preprare node への python インストール
+  - Ubuntu ppa 追加などの処理がある
 * target-scripts/setup-py.sh
   - target node への python オフラインインストール
+  - このファイルは普通変更は不要なはずだが、念の為
 
 
 
