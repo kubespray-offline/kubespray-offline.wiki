@@ -36,7 +36,16 @@ Python 3 はいくつかバージョンがある
   - python3 => 3.12
   - python3.12 => これを使う
 
+## Python バージョンを上げる場合
 
+以下の箇所の修正が必要
+
+* prepare-pkgs.sh
+  - preprare node への python インストール
+* pkglist/*
+  - オフラインインストール用の python パッケージ
+* target-scripts/setup-py.sh
+  - target node への python オフラインインストール
 
 
 
