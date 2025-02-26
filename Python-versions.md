@@ -43,10 +43,15 @@ Python 3 はいくつかバージョンがある
 
 以下の箇所の修正が必要
 
-* prepare-pkgs.sh
-  - preprare node への python インストール
+* target-scripts/pyver.sh
+  - Python バージョンの選択ロジック
 * pkglist/*
   - オフラインインストール用の python パッケージ
+
+以下は必要に応じて
+
+* prepare-pkgs.sh
+  - preprare node への python インストール
 * target-scripts/setup-py.sh
   - target node への python オフラインインストール
 
