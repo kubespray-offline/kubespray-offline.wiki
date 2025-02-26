@@ -22,7 +22,7 @@ Python 3 はいくつかバージョンがある
     - python3.12
 * 9.x
   - python3 => 3.9
-  - 存在する Python パッケージ
+  - 存在する Python パッケージ (EPELなし)
     - python3.11 => これを使う
     - python3.12
 
