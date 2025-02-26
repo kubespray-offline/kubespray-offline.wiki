@@ -14,7 +14,7 @@ Python 3 はいくつかバージョンがある
 
 * 8.x
   - python3 => 3.6
-  - 存在する Python パッケージ
+  - 存在する Python パッケージ (EPEL使用時)
     - python36
     - python38
     - python39
