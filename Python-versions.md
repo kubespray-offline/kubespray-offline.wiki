@@ -33,7 +33,7 @@ Python 3 はいくつかバージョンがある
   - 存在する Python バージョン
     - 3.8
     - 3.9
-  - [ppa:deadsnakes/ppa](https://launchpad.net/~deadsnakes/+archive/ubuntu/ppa) を使用すれば python3.10 以降も使える
+  - [ppa:deadsnakes/ppa](https://launchpad.net/~deadsnakes/+archive/ubuntu/ppa)使用時
     - 3.5～3.7
     - 3.10
     - 3.11 => これを使う
@@ -44,7 +44,7 @@ Python 3 はいくつかバージョンがある
   - 存在する Python バージョン
     - 3.10
     - 3.11 => これを使う
-  - [ppa:deadsnakes/ppa](https://launchpad.net/~deadsnakes/+archive/ubuntu/ppa) を使えば python3.12も使える
+  - [ppa:deadsnakes/ppa](https://launchpad.net/~deadsnakes/+archive/ubuntu/ppa)使用時
     - 3.7～3.9
     - 3.11
     - 3.12
@@ -54,7 +54,7 @@ Python 3 はいくつかバージョンがある
   - 存在する Python バージョン
     - 3.12 => これを使う
     - 3.13
-  - [ppa:deadsnakes/ppa](https://launchpad.net/~deadsnakes/+archive/ubuntu/ppa)
+  - [ppa:deadsnakes/ppa](https://launchpad.net/~deadsnakes/+archive/ubuntu/ppa)使用時
     - 3.7～3.11
     - 3.13
 
