@@ -54,7 +54,9 @@ Python 3 はいくつかバージョンがある
   - 存在する Python バージョン
     - 3.12 => これを使う
     - 3.13
-  - 注) python3.11以下は存在しない
+  - [ppa:deadsnakes/ppa](https://launchpad.net/~deadsnakes/+archive/ubuntu/ppa)
+    - 3.7～3.11
+    - 3.13
 
 ## Python バージョンを上げる場合
 
