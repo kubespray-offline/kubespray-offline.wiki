@@ -4,10 +4,11 @@
 
 Kubespray 2.27.0 -> ansible 9.13.0 -> ansible-core 2.16.14 -> Python 3.10 - 3.12
 
-現時点では、Ubuntu 24.04 のみ Python 3.12 を使い、その他はすべて Python 3.11 を使う
+方針: 現時点では、Ubuntu 24.04 のみ Python 3.12 を使い、その他はすべて Python 3.11 を使う
 
-全部 3.12 にあげてもいいのだが、Ubuntu 22.04 だけ ppa 追加が必要になるので、3.11 サポートが切られるまではまだいいかな。。。
-(ansible-core 2.18 は python 3.11-3.13 までサポートされている。2.19 もたぶん同じ)
+* Kubespray は比較的古い(EOL にならないぎりぎり)の Ansible を使っている
+* 全部 3.12 にあげてもいいのだが、Ubuntu 22.04 だけ ppa 追加が必要になるので、3.11 サポートが切られるまではまだいいかな。。。
+  - ansible-core 2.18 は python 3.11-3.13 までサポートされている。EOL は 2026/5。2.19 もたぶん同じ
 
 ## RHEL / AlmaLinux / RockyLinux
 
