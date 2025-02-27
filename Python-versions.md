@@ -33,14 +33,14 @@ Python 3 はいくつかバージョンがある
   - 存在する Python バージョン
     - 3.8
     - 3.9
-  - ppa:deadsnakes/ppa を使用すれば python3.10 以降も使える
+  - [ppa:deadsnakes/ppa](https://launchpad.net/~deadsnakes/+archive/ubuntu/ppa) を使用すれば python3.10 以降も使える
     - python3.11 => これを使う
 * 22.04
   - python3 => 3.10
   - 存在する Python バージョン
     - 3.10
     - 3.11 => これを使う
-  - 3.12 はデフォルトではない。ppa:deadsnakes/ppa を使えば python3.12も使える
+  - 3.12 はデフォルトではない。[ppa:deadsnakes/ppa](https://launchpad.net/~deadsnakes/+archive/ubuntu/ppa) を使えば python3.12も使える
 * 24.04
   - python3 => 3.12
   - 存在する Python バージョン
