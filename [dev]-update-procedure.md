@@ -13,7 +13,7 @@ Kubespray に合わせるもの
 その他、必要に応じて変更するもの
 
 * imagelists/images.txt
-  - 変更する場合は target-scripts の　start-*.sh も変更必要
+  - 変更する場合は target-scripts の config.sh (start-*.sh から読み込まれる) も変更必要
 * pkglist/*
 
 
