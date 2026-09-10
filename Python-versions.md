@@ -62,6 +62,7 @@ Python 3 はいくつかバージョンがある
   - [ppa:deadsnakes/ppa](https://launchpad.net/~deadsnakes/+archive/ubuntu/ppa)使用時
     - 3.7～3.11
     - 3.13
+* 26.04
 
 ## Python バージョンを上げる場合
 
