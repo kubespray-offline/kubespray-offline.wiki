@@ -30,7 +30,12 @@ Python 3 はいくつかバージョンがある
     - python3.11 => これを使う
     - python3.12
 * 10.x
-  - python3 => 3.???
+  - python3 => 3.12
+  - 存在する Python パッケージ
+    - python3.9
+    - python3.11
+    - python3.12
+    - python3.13
 
 ## Ubuntu
 
