@@ -18,7 +18,7 @@ Kubespray 2.31.0 -> ansible 11.13.0 -> ansible-core 2.18.12 -> Python 3.11- 3.13
 - Ubuntu 26.04: 3.14
 - それ以外: 3.11
 
-## ansible-core 2.21
+## ansible-core 2.21 での変更
 
 [Upgrade to ansible-core 2.21 and reevaluate older operating system support](https://github.com/kubernetes-sigs/kubespray/issues/13487)
 
