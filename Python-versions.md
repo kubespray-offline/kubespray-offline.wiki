@@ -40,17 +40,6 @@ Python 3 はいくつかバージョンがある
 ## Ubuntu
 
 * 20.04 => EOL になったので捨てていい
-  - python3 => 3.8
-  - 存在する Python バージョン
-    - 3.8
-    - 3.9
-  - [ppa:deadsnakes/ppa](https://launchpad.net/~deadsnakes/+archive/ubuntu/ppa)使用時
-    - 3.5～3.7
-    - 3.10
-    - 3.11 => これを使う
-    - 3.12
-    - 3.13
-  - 注: Ubuntu 20.04 自体、EOL が 2025/4/2 なのでそろそろ切るか？ 
 * 22.04
   - python3 => 3.10
   - 存在する Python バージョン
