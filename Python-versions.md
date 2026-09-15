@@ -22,7 +22,7 @@ Kubespray 2.31.0 -> ansible 11.13.0 -> ansible-core 2.18.12 -> Python 3.11- 3.13
 
 Python 3 はいくつかバージョンがある
 
-* 8.x
+* 8.x : Kubespray サポート停止
   - python3 => 3.6
   - 存在する Python パッケージ (EPELなし)
     - python36
