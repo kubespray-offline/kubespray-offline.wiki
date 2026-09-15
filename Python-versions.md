@@ -12,6 +12,12 @@ Kubespray 2.31.0 -> ansible 11.13.0 -> ansible-core 2.18.12 -> Python 3.11- 3.13
   - ansible-core 2.20 から python 3.12-3.14 となり、 **Python 3.11 が切られる**
 * Kubespray は比較的古い(EOL にならないぎりぎり)の Ansible を使っている。ので、最新 Ansible まで追従しなくてもよい。
 
+修正方針: 以下のようにするのがよいか？
+- RHEL 10: 3.12
+- Ubuntu 24.04: 3.12
+- Ubuntu 26.04: 3.14
+- それ以外: 3.11
+
 ## RHEL / AlmaLinux / RockyLinux
 
 Python 3 はいくつかバージョンがある
